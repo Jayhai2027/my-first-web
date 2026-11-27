@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}非仙勿扰-{{ mod_title|default:"仙界" }}{% endblock %}
+{% block content %}
+<div>
+  {{ content_html|safe }}
+</div>
+{% endblock %}

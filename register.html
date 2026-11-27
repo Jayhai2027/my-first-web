@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}非仙勿扰-注册{% endblock %}
+{% block content %}
+<div>
+  {% if error %}<span class="notice">{{ error }}</span><br>{% endif %}
+  <form method="post" action="/rs" autocomplete="off" id="regForm">
+    {% csrf_token %}
+    用户名:<input type="text" id="idUserName" name="1" maxlength="15"><br>
+    密　码:<input type="password" id="idPwd" name="2" maxlength="15"><br>
+    确定密码:<input type="password" id="idPwd2" name="3" maxlength="15"><br>
+    验证码:<input type="text" name="4" id="idCode" maxlength="6"><br>
+    <img alt="验证码" id="Img" src="/rsc?pid=replica&t={% now 'U' %}" onclick="this.src='/rsc?pid=replica&t='+Date.now()"><br>
+    (点击图片可刷新)<br>
+    <button type="submit" class="wml-go-btn">立即注册</button>
+  </form>
+  <a href="/rl">立刻登陆</a><br>
+  文网游备字〔2016〕M-SNG 5620号<br>
+  《网络文化经营许可证》粤网文[2016]3308-7161<br>
+  批准文号:新广出审[2016]4296号    游戏版号: ISBN978-7-7979-2857-1<br>
+  著作权人:深圳市苏摩科技有限公司 出版单位：北京艺术与科学电子出版社<br>
+  运营单位:深圳市苏摩科技有限公司<br>
+  为维护未成年人健康上网环境，本游戏不支持实名认证18岁以下的用户登录体验<br>
+  注：账号只能包含字母、数字、下划线，字母区分大小写，长度6到15位<br>
+  <a href="/rl">返回</a><br>
+</div>
+{% endblock %}

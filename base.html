@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>{% block title %}非仙勿扰-仙界{% endblock %}</title>
+<style>
+  /* =========================================================
+     复刻样式：与原站一致 —— 原站是纯 WML/WAP 文字页，没有任何 CSS。
+     因此本复刻也不附加任何自定义排版/字体/居中/卡片样式，
+     完全使用浏览器默认渲染（白底黑字、左对齐、默认字体、
+     蓝色下划线链接、无边框/无渐变/无圆角的纯文本排版）。
+     ========================================================= */
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: #ffffff;
+    color: #000000;
+    -webkit-text-size-adjust: 100%;
+  }
+  /* 链接：浏览器默认的经典蓝色下划线 */
+  a { color: #0000ee; text-decoration: underline; }
+  a:visited { color: #551a8b; }
+  a:hover { color: #d40000; }
+  /* WML <anchor> 转成的按钮：渲染为普通下划线链接，与 WAP 一致 */
+  button, .wml-go-btn, input[type=submit] {
+    background: none;
+    border: none;
+    color: #0000ee;
+    text-decoration: underline;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+    font: inherit;
+  }
+  button:hover, .wml-go-btn:hover, input[type=submit]:hover { color: #d40000; }
+  .wml-go { display: inline; }
+  form.wml-go { display: inline; }
+  .notice { color: #cc0000; }
+  .dim { color: #666666; }
+  footer { color: #000000; margin-top: 8px; }
+</style>
+</head>
+<body>
+  {% block content %}{% endblock %}
+  {% block scripts %}{% endblock %}
+</body>
+</html>

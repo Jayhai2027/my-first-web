@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}非仙勿扰-登录{% endblock %}
+{% block content %}
+<div>
+  新非仙勿扰<br>
+  <img alt="非仙勿扰" src="http://fxwr0.ppsea.com/img/fxwr.jpg"><br>
+  三两仙友，论道炼丹，开帮立派，星火传承……闲云野鹤的隐居修仙，
+  或是惊心动魄的成神之路，命运掌握在你自己的手中！……<br>
+  {% if error %}<span class="notice">{{ error }}</span><br>{% endif %}
+  <form method="post" action="/login" autocomplete="off" id="loginForm">
+    {% csrf_token %}
+    用户名:<input type="text" id="idUserName" name="1" maxlength="15"><br>
+    密　码:<input type="password" id="idPwd" name="2" maxlength="15"><br>
+    <button type="submit" class="wml-go-btn">登录游戏</button>
+  </form>
+  <a href="/rl?type=2">立即注册</a><br>
+  健康游戏忠告<br>
+  抵制不良游戏，拒绝盗版游戏。注意自我保护，谨防受骗上当。<br>
+  适度游戏益脑，沉迷游戏伤身。合理安排时间，享受健康生活。<br>
+  【客服帮助】<br>
+  官方交流群：544640777<br>
+  <a href="/fw.html">玩家服务条款</a><br>
+  文网游备字〔2016〕M-SNG 5620号<br>
+  《网络文化经营许可证》粤网文[2016]3308-716<br>
+  批准文号:新广出审[2016]4296号    游戏版号: ISBN978-7-7979-2857-1<br>
+  著作权人:深圳市苏摩科技有限公司 出版单位：北京艺术与科学电子出版社<br>
+  运营单位:深圳市苏摩科技有限公司<br>
+  为维护未成年人健康上网环境，本游戏不支持实名认证18岁以下的用户登录体验<br>
+</div>
+{% endblock %}
